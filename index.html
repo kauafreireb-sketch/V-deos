@@ -109,6 +109,7 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .ps{text-align:left;font-size:16px}
 .qr{width:220px;margin:8px auto 0;border:6px solid #fff;image-rendering:pixelated}
 .cod{background:#0d0912;border:1px solid var(--line);font:12px monospace;color:#ffd9a8;padding:10px;word-break:break-all;text-align:left;margin-bottom:14px;max-height:72px;overflow:auto}
+.envio{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .x{position:absolute;top:8px;right:8px;width:44px;height:44px;background:none;border:0;color:var(--mute);font-size:22px;cursor:pointer}
 
 .rev{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
@@ -215,8 +216,12 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <div class="valor" style="font-size:32px;margin:6px 0 10px">R$ 19,90</div>
 <div class="cod" id="cod">00020126360014br.gov.bcb.pix0114+5583987347761520400005303986540519.905802BR5920KAUA FREIRE DE BRITO6007PARAIBA62110507EBOOKIA630435DD</div>
 <button class="btn sm" id="copiar">Copiar código Pix</button>
-<p class="ps" style="margin-top:20px"><b>2.</b> Mande o comprovante na DM do Instagram <b>@historiasdeia5689</b>. O PDF chega por lá.</p>
-<a class="btn sm" id="dm" href="https://ig.me/m/historiasdeia5689" target="_blank" rel="noopener" style="background:var(--cyan)">Enviar comprovante</a>
+<p class="ps" style="margin-top:20px"><b>2.</b> Mande o comprovante por um destes caminhos. O PDF chega por lá.</p>
+<div class="envio">
+<a class="btn sm" id="dm" href="https://ig.me/m/historiasdeia5689" target="_blank" rel="noopener" style="background:var(--cyan)">Instagram</a>
+<a class="btn sm" id="zap" href="https://wa.me/5583987347761?text=Oi!%20Paguei%20o%20Pix%20do%20e-book%20S%C3%A9rie%20animada%20com%20IA.%20Segue%20o%20comprovante%3A" target="_blank" rel="noopener" style="background:#4ee07a">WhatsApp</a>
+</div>
+<p class="ps" style="margin:10px 0 0;font-size:14px;color:var(--mute)">Instagram @historiasdeia5689 · WhatsApp (83) 98734-7761</p>
 <p class="ps" style="margin:18px 0 0;font-size:14px;color:var(--mute)">Pix para Kauã Freire de Brito</p>
 <button class="x" id="fechar" aria-label="Fechar">✕</button>
 </div></div>
@@ -260,7 +265,7 @@ tr.addEventListener('keydown', e=>{ if(e.key==='ArrowLeft') passo(-1); if(e.key=
 const faq = [
 ['Preciso saber programar?','Não. O e-book foi feito para quem nunca programou. Você conversa com a IA em português e ela faz o código.'],
 ['O que eu preciso ter?','Um computador com Windows ou Mac e o app do Claude num plano pago. Os outros programas são gratuitos.'],
-['Como recebo o e-book?','Pague pelo Pix e mande o comprovante na DM do Instagram @historiasdeia5689. O PDF chega por lá. Dá para ler no celular ou no computador.'],
+['Como recebo o e-book?','Pague pelo Pix e mande o comprovante na DM do Instagram @historiasdeia5689 ou no WhatsApp (83) 98734-7761. O PDF chega por lá. Dá para ler no celular ou no computador.'],
 ['Vou ficar famoso com isso?','Ninguém pode prometer isso. O e-book ensina um método para fazer vídeos bonitos com constância; o resto depende de você.'],
 ['Posso usar personagens de anime?','Não. O e-book ensina a criar personagens e histórias seus, o que também protege seu canal.']
 ];
